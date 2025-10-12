@@ -1,0 +1,23 @@
+.sidebar ul{
+    list-style:none;
+    text-decoration:none;  
+}
+.sidebar ul li{
+    margin-bottom:20px;
+    text-decoration:none; 
+}
+textarea{
+    height:120px;
+}  
+/* button{
+    background-color:rgb(13,5,104);
+    color:white;  
+    padding:7px;
+   
+} */
+
+.sign{
+    width:100%;
+    
+}
+ 
